@@ -12,7 +12,7 @@ if not api_key:
     st.warning("Pehle API Key daalo, phir app chalegi")
     st.stop()
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel("gemini-1.5-flash")
+model = genai.GenerativeModel("gemini-2.0-flash")
 
 # Sidebar - Mode Select
 mode = st.sidebar.selectbox("Kya karna hai?",
