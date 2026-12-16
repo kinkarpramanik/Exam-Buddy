@@ -12,4 +12,5 @@ Upload any PDF and get instant help in Bengali, Hindi, or English.
 
 ### 🛠️ Tech Used
 - Python, Streamlit, Google Gemini AI, PyMuPDF
-
+### 🚀 Try Live App Here:
+https://exam-buddy-agent.streamlit.app
